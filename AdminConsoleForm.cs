@@ -36,8 +36,9 @@ namespace OliveBranchBakesGroupProject
 
         private void btnBranch2_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Placeholder");
-            // you can delete above
+            var branchForm = new OliveBranchBakesGroupProject.Branches.JoaoBirmingham.WelcomeForm();
+            branchForm.Show();
+            this.Hide();
         }
 
         private void btnBranch3_Click(object sender, EventArgs e)
