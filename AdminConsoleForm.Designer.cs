@@ -56,9 +56,9 @@
             this.btnBranch2.Font = new System.Drawing.Font("Old English Text MT", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBranch2.Location = new System.Drawing.Point(71, 202);
             this.btnBranch2.Name = "btnBranch2";
-            this.btnBranch2.Size = new System.Drawing.Size(115, 47);
+            this.btnBranch2.Size = new System.Drawing.Size(122, 47);
             this.btnBranch2.TabIndex = 1;
-            this.btnBranch2.Text = "Birmingham";
+            this.btnBranch2.Text = "Montgomery";
             this.btnBranch2.UseVisualStyleBackColor = false;
             this.btnBranch2.Click += new System.EventHandler(this.btnBranch2_Click);
             // 

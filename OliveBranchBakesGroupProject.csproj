@@ -53,71 +53,71 @@
     <Compile Include="AdminConsoleForm.Designer.cs">
       <DependentUpon>AdminConsoleForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\AccountForm.Designer.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\AccountForm.Designer.cs">
       <DependentUpon>AccountForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\AccountForm.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\AccountForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\BakeryTheme.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Forms\CustomerOrderForm.Designer.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\BakeryTheme.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Forms\CustomerOrderForm.Designer.cs">
       <DependentUpon>CustomerOrderForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\CustomerOrderForm.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\CustomerOrderForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\FormNavigation.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Forms\MenuDataForm.Designer.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\FormNavigation.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Forms\MenuDataForm.Designer.cs">
       <DependentUpon>MenuDataForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\MenuDataForm.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\MenuDataForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\OrderSummaryForm.Designer.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\OrderSummaryForm.Designer.cs">
       <DependentUpon>OrderSummaryForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\OrderSummaryForm.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\OrderSummaryForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\ProjectInfoForm.Designer.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\ProjectInfoForm.Designer.cs">
       <DependentUpon>ProjectInfoForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\ProjectInfoForm.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\ProjectInfoForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\WelcomeForm.Designer.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\WelcomeForm.Designer.cs">
       <DependentUpon>WelcomeForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Forms\WelcomeForm.cs">
+    <Compile Include="Branches\JoaoMontgomery\Forms\WelcomeForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Branches\JoaoBirmingham\Models\AccountCustomer.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\Administrator.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\AllergyInfo.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\Customer.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\DailyCapacityRule.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\GuestCustomer.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\MenuCategory.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\MenuItem.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\OperationsRule.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\Order.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\OrderItem.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\OrderStatus.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\PricingRule.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\RegularMenuItem.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\SeasonalMenuItem.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Models\SubtotalDiscountRule.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\AdminAuthService.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\CustomerService.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\DataStore.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\IOrderStore.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\JsonFile.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\MenuService.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\OrderService.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\OrderStore.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\PricingService.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\SchedulingService.cs" />
-    <Compile Include="Branches\JoaoBirmingham\Services\TestRunner.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\AccountCustomer.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\Administrator.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\AllergyInfo.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\Customer.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\DailyCapacityRule.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\GuestCustomer.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\MenuCategory.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\MenuItem.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\OperationsRule.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\Order.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\OrderItem.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\OrderStatus.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\PricingRule.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\RegularMenuItem.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\SeasonalMenuItem.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Models\SubtotalDiscountRule.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\AdminAuthService.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\CustomerService.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\DataStore.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\IOrderStore.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\JsonFile.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\MenuService.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\OrderService.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\OrderStore.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\PricingService.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\SchedulingService.cs" />
+    <Compile Include="Branches\JoaoMontgomery\Services\TestRunner.cs" />
     <Compile Include="Branches\SharonHuntsville\AdminConsoleForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -224,7 +224,7 @@
     <Content Include="Branches\SharonHuntsville\yourordertitletextPROPERSIZE.png" />
     <None Include="Resources\V4backgroundimageadminconsole.jpg" />
     <None Include="Resources\backgroundadminconsolereal.jpg" />
-    <None Include="Resources\joaobirminghamlogo.png" />
+    <None Include="Resources\joaomontgomerylogo.png" />
     <None Include="Resources\thethreemusketeerslogo.png" />
   </ItemGroup>
   <ItemGroup>
