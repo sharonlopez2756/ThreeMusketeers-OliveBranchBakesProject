@@ -73,9 +73,9 @@ namespace OliveBranchBakesGroupProject.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap joaomontgomerylogo {
+        internal static System.Drawing.Bitmap joaobirminghamlogo {
             get {
-                object obj = ResourceManager.GetObject("joaomontgomerylogo", resourceCulture);
+                object obj = ResourceManager.GetObject("joaobirminghamlogo", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

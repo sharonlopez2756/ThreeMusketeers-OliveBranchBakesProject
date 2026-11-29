@@ -36,7 +36,7 @@ namespace OliveBranchBakesGroupProject
 
         private void btnBranch2_Click(object sender, EventArgs e)
         {
-            var branchForm = new OliveBranchBakesGroupProject.Branches.JoaoMontgomery.WelcomeForm();
+            var branchForm = new OliveBranchBakesGroupProject.Branches.JoaoBirmingham.WelcomeForm();
             branchForm.Show();
             this.Hide();
         }
