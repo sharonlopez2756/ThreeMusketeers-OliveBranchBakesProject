@@ -34,7 +34,7 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
             btnBackToConsole.Click += BtnBackToConsole_Click;
             this.Controls.Add(btnBackToConsole);
             btnBackToConsole.BringToFront();
-            
+            this.Text = "Olive Branch Bakes - Huntsville";
 
         }
 
