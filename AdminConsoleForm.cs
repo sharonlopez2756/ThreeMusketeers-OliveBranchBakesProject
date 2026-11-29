@@ -47,6 +47,13 @@ namespace OliveBranchBakesGroupProject
             // you can delete above
         }
 
+        // closing the console with the X ends the app, even if other forms are still hidden
+        protected override void OnFormClosed(FormClosedEventArgs e)
+        {
+            base.OnFormClosed(e);
+            Application.Exit();
+        }
+
         private void AdminConsoleForm_Load(object sender, EventArgs e)
         {
 
