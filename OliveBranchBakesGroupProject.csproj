@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8BD99629-1AAF-42B1-99FD-AAB6AA2774CF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>OliveBranchBakesGroupProject</RootNamespace>
+    <AssemblyName>OliveBranchBakesGroupProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminConsoleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminConsoleForm.Designer.cs">
+      <DependentUpon>AdminConsoleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\AdminConsoleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\AdminConsoleForm.Designer.cs" />
+    <Compile Include="Branches\SharonHuntsville\AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\AdminLoginForm.Designer.cs" />
+    <Compile Include="Branches\SharonHuntsville\AdminService.cs" />
+    <Compile Include="Branches\SharonHuntsville\AdminUser.cs" />
+    <Compile Include="Branches\SharonHuntsville\AppSettings.cs" />
+    <Compile Include="Branches\SharonHuntsville\BakeryRuleService.cs" />
+    <Compile Include="Branches\SharonHuntsville\Customer.cs" />
+    <Compile Include="Branches\SharonHuntsville\CustomerAccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\CustomerAccountForm.Designer.cs" />
+    <Compile Include="Branches\SharonHuntsville\CustomerOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\CustomerOrderForm.Designer.cs" />
+    <Compile Include="Branches\SharonHuntsville\CustomerService.cs" />
+    <Compile Include="Branches\SharonHuntsville\DataStore.cs" />
+    <Compile Include="Branches\SharonHuntsville\IAdminService.cs" />
+    <Compile Include="Branches\SharonHuntsville\ICustomerService.cs" />
+    <Compile Include="Branches\SharonHuntsville\IOrderService.cs" />
+    <Compile Include="Branches\SharonHuntsville\IPricingService.cs" />
+    <Compile Include="Branches\SharonHuntsville\IProductService.cs" />
+    <Compile Include="Branches\SharonHuntsville\ISchedulingService.cs" />
+    <Compile Include="Branches\SharonHuntsville\Order.cs" />
+    <Compile Include="Branches\SharonHuntsville\OrderItem.cs" />
+    <Compile Include="Branches\SharonHuntsville\OrderService.cs" />
+    <Compile Include="Branches\SharonHuntsville\OrderSummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\OrderSummaryForm.Designer.cs" />
+    <Compile Include="Branches\SharonHuntsville\PricingService.cs" />
+    <Compile Include="Branches\SharonHuntsville\Product.cs" />
+    <Compile Include="Branches\SharonHuntsville\ProductService.cs" />
+    <Compile Include="Branches\SharonHuntsville\SchedulingService.cs" />
+    <Compile Include="Branches\SharonHuntsville\Session.cs" />
+    <Compile Include="Branches\SharonHuntsville\WelcomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\SharonHuntsville\WelcomeForm.Designer.cs" />
+    <Compile Include="AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminLoginForm.Designer.cs">
+      <DependentUpon>AdminLoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AdminConsoleForm.resx">
+      <DependentUpon>AdminConsoleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminLoginForm.resx">
+      <DependentUpon>AdminLoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Branches\SharonHuntsville\AdminConsoleForm.resx" />
+    <EmbeddedResource Include="Branches\SharonHuntsville\AdminLoginForm.resx" />
+    <EmbeddedResource Include="Branches\SharonHuntsville\CustomerAccountForm.resx" />
+    <EmbeddedResource Include="Branches\SharonHuntsville\CustomerOrderForm.resx" />
+    <EmbeddedResource Include="Branches\SharonHuntsville\OrderSummaryForm.resx" />
+    <EmbeddedResource Include="Branches\SharonHuntsville\WelcomeForm.resx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Branches\SharonHuntsville\adminconsolepic.png" />
+    <Content Include="Branches\SharonHuntsville\Adminlogintext.png" />
+    <Content Include="Branches\SharonHuntsville\bakerywelcomebackground.gif" />
+    <Content Include="Branches\SharonHuntsville\cakepicture2.gif" />
+    <Content Include="Branches\SharonHuntsville\cakepictureaesthetic.gif" />
+    <Content Include="Branches\SharonHuntsville\category.png" />
+    <Content Include="Branches\SharonHuntsville\menudayofpicture.png" />
+    <Content Include="Branches\SharonHuntsville\myaccounttextimage.png" />
+    <Content Include="Branches\SharonHuntsville\myaccounttextimageWORKING.png" />
+    <Content Include="Branches\SharonHuntsville\olivebranchbakestitle.png" />
+    <Content Include="Branches\SharonHuntsville\ordersummarytext.png" />
+    <Content Include="Branches\SharonHuntsville\pickupdatetext.png" />
+    <Content Include="Branches\SharonHuntsville\pickupnotestext.png" />
+    <Content Include="Branches\SharonHuntsville\yourordertitletext.png" />
+    <Content Include="Branches\SharonHuntsville\yourordertitletextPROPERSIZE.png" />
+    <None Include="Resources\V4backgroundimageadminconsole.jpg" />
+    <None Include="Resources\backgroundadminconsolereal.jpg" />
+    <None Include="Resources\thethreemusketeerslogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Branches\JoaoBirmingham\" />
+    <Folder Include="Branches\WyattMontgomery\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
