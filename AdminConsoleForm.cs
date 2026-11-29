@@ -36,14 +36,22 @@ namespace OliveBranchBakesGroupProject
 
         private void btnBranch2_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Placeholder");
-            // you can delete above
+            var branchForm = new OliveBranchBakesGroupProject.Branches.JoaoBirmingham.WelcomeForm();
+            branchForm.Show();
+            this.Hide();
         }
 
         private void btnBranch3_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Placeholder");
             // you can delete above
+        }
+
+        // closing the console with the X ends the app, even if other forms are still hidden
+        protected override void OnFormClosed(FormClosedEventArgs e)
+        {
+            base.OnFormClosed(e);
+            Application.Exit();
         }
 
         private void AdminConsoleForm_Load(object sender, EventArgs e)
