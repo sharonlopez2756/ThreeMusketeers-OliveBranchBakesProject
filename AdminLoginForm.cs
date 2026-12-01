@@ -16,11 +16,20 @@ namespace OliveBranchBakesGroupProject
         public AdminLoginForm()
         {
             InitializeComponent();
+            if (Errorlabel2 != null)
+                Errorlabel2.Text = "";
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            if (txtUsername.Text == "oliveadmin" && txtPassword.Text == "oliveadmin123")
+            if (Errorlabel2 != null)
+                Errorlabel2.Text = "";
+
+            string user = txtUsername2 != null ? (txtUsername2.Text ?? "").Trim() : "";
+            string pass = txtPassword2 != null ? (txtPassword2.Text ?? "") : "";
+
+            if (string.Equals(user, "oliveadmin", StringComparison.OrdinalIgnoreCase)
+                && pass == "oliveadmin123")
             {
                 AdminConsoleForm console = new AdminConsoleForm();
                 console.Show();
@@ -28,7 +37,10 @@ namespace OliveBranchBakesGroupProject
             }
             else
             {
-                MessageBox.Show("Invalid username or password.");
+                if (Errorlabel2 != null)
+                    Errorlabel2.Text = "Invalid username or password.";
+                else
+                    MessageBox.Show("Invalid username or password.");
             }
         }
     }

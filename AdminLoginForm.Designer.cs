@@ -28,43 +28,96 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.txtUsername = new System.Windows.Forms.TextBox();
-            this.txtPassword = new System.Windows.Forms.TextBox();
-            this.btnLogin = new System.Windows.Forms.Button();
+            this.txtUsername2 = new System.Windows.Forms.TextBox();
+            this.txtPassword2 = new System.Windows.Forms.TextBox();
+            this.btnLogin2 = new System.Windows.Forms.Button();
+            this.Errorlabel2 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
-            // txtUsername
+            // txtUsername2
             // 
-            this.txtUsername.Location = new System.Drawing.Point(147, 89);
-            this.txtUsername.Name = "txtUsername";
-            this.txtUsername.Size = new System.Drawing.Size(193, 20);
-            this.txtUsername.TabIndex = 0;
+            this.txtUsername2.Location = new System.Drawing.Point(40, 100);
+            this.txtUsername2.Name = "txtUsername2";
+            this.txtUsername2.Size = new System.Drawing.Size(193, 20);
+            this.txtUsername2.TabIndex = 0;
             // 
-            // txtPassword
+            // txtPassword2
             // 
-            this.txtPassword.Location = new System.Drawing.Point(147, 136);
-            this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(193, 20);
-            this.txtPassword.TabIndex = 1;
+            this.txtPassword2.Location = new System.Drawing.Point(40, 150);
+            this.txtPassword2.Name = "txtPassword2";
+            this.txtPassword2.Size = new System.Drawing.Size(193, 20);
+            this.txtPassword2.TabIndex = 1;
             // 
-            // btnLogin
+            // btnLogin2
             // 
-            this.btnLogin.Location = new System.Drawing.Point(147, 178);
-            this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(75, 23);
-            this.btnLogin.TabIndex = 2;
-            this.btnLogin.Text = "button1";
-            this.btnLogin.UseVisualStyleBackColor = true;
-            this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
+            this.btnLogin2.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.btnLogin2.Font = new System.Drawing.Font("Old English Text MT", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogin2.Location = new System.Drawing.Point(40, 189);
+            this.btnLogin2.Name = "btnLogin2";
+            this.btnLogin2.Size = new System.Drawing.Size(77, 31);
+            this.btnLogin2.TabIndex = 2;
+            this.btnLogin2.Text = "Login";
+            this.btnLogin2.UseVisualStyleBackColor = false;
+            this.btnLogin2.Click += new System.EventHandler(this.btnLogin_Click);
+            // 
+            // Errorlabel2
+            // 
+            this.Errorlabel2.AutoSize = true;
+            this.Errorlabel2.BackColor = System.Drawing.Color.Transparent;
+            this.Errorlabel2.Location = new System.Drawing.Point(135, 194);
+            this.Errorlabel2.Name = "Errorlabel2";
+            this.Errorlabel2.Size = new System.Drawing.Size(0, 13);
+            this.Errorlabel2.TabIndex = 3;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.label1.Font = new System.Drawing.Font("Old English Text MT", 27.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(32, 20);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(223, 44);
+            this.label1.TabIndex = 4;
+            this.label1.Text = "Admin Login";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("Old English Text MT", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(36, 74);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(85, 23);
+            this.label2.TabIndex = 5;
+            this.label2.Text = "Username";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.Font = new System.Drawing.Font("Old English Text MT", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(36, 123);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(86, 23);
+            this.label3.TabIndex = 6;
+            this.label3.Text = "Password";
             // 
             // AdminLoginForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.btnLogin);
-            this.Controls.Add(this.txtPassword);
-            this.Controls.Add(this.txtUsername);
+            this.BackgroundImage = global::OliveBranchBakesGroupProject.Properties.Resources.V4backgroundimageadminconsole;
+            this.ClientSize = new System.Drawing.Size(277, 247);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.Errorlabel2);
+            this.Controls.Add(this.btnLogin2);
+            this.Controls.Add(this.txtPassword2);
+            this.Controls.Add(this.txtUsername2);
             this.Name = "AdminLoginForm";
             this.Text = "Form1";
             this.ResumeLayout(false);
@@ -74,9 +127,13 @@
 
         #endregion
 
-        private System.Windows.Forms.TextBox txtUsername;
-        private System.Windows.Forms.TextBox txtPassword;
-        private System.Windows.Forms.Button btnLogin;
+        private System.Windows.Forms.TextBox txtUsername2;
+        private System.Windows.Forms.TextBox txtPassword2;
+        private System.Windows.Forms.Button btnLogin2;
+        private System.Windows.Forms.Label Errorlabel2;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
     }
 }
 

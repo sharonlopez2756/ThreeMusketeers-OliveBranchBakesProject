@@ -16,7 +16,7 @@ namespace OliveBranchBakesGroupProject
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new AdminConsoleForm());
+            Application.Run(new AdminLoginForm());
         }
     }
 }
