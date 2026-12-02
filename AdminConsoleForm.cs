@@ -43,8 +43,9 @@ namespace OliveBranchBakesGroupProject
 
         private void btnBranch3_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Placeholder");
-            // you can delete above
+            var branchForm = new OliveBranchBakesProject.Branches.WyattMontgomery.Forms.WelcomeFormV3();
+            branchForm.Show();
+            this.Hide();
         }
 
         // closing the console with the X ends the app, even if other forms are still hidden

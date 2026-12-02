@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -169,6 +169,47 @@
     <Compile Include="AdminLoginForm.Designer.cs">
       <DependentUpon>AdminLoginForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Branches\WyattMontgomery\AdminConsoleFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\AdminConsoleFormV3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\AdminLoginFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\AdminLoginFormV3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\CartV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\CustomerAccountFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\CustomerAccountFormV3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\CustomerOrderFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\CustomerOrderFormV3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\CustomerServiceV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\CustomerV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\DataStoreV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\Form1V3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\Form1V3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\MenuItemV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\OrderItemV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\OrderServiceV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\OrderSummaryFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\OrderSummaryFormV3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\OrderV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\ProductV3.cs" />
+    <Compile Include="Branches\WyattMontgomery\ProjectInfoFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\ProjectInfoFormV3.Designer.cs" />
+    <Compile Include="Branches\WyattMontgomery\WelcomeFormV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Branches\WyattMontgomery\WelcomeFormV3.Designer.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="AdminConsoleForm.resx">
@@ -182,7 +223,16 @@
     <EmbeddedResource Include="Branches\SharonHuntsville\CustomerAccountForm.resx" />
     <EmbeddedResource Include="Branches\SharonHuntsville\CustomerOrderForm.resx" />
     <EmbeddedResource Include="Branches\SharonHuntsville\OrderSummaryForm.resx" />
+    <EmbeddedResource Include="Branches\SharonHuntsville\Resources.resx" />
     <EmbeddedResource Include="Branches\SharonHuntsville\WelcomeForm.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\AdminConsoleFormV3.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\AdminLoginFormV3.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\CustomerAccountFormV3.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\CustomerOrderFormV3.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\OrderSummaryFormV3.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\ProjectInfoFormV3.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\Resources.resx" />
+    <EmbeddedResource Include="Branches\WyattMontgomery\WelcomeFormV3.resx" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -227,8 +277,6 @@
     <None Include="Resources\joaobirminghamlogo.png" />
     <None Include="Resources\thethreemusketeerslogo.png" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Branches\WyattMontgomery\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
