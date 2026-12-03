@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using OliveBranchBakesGroupProject.Logins;
 
 namespace OliveBranchBakesGroupProject
 {
@@ -28,8 +29,7 @@ namespace OliveBranchBakesGroupProject
             string user = txtUsername2 != null ? (txtUsername2.Text ?? "").Trim() : "";
             string pass = txtPassword2 != null ? (txtPassword2.Text ?? "") : "";
 
-            if (string.Equals(user, "oliveadmin", StringComparison.OrdinalIgnoreCase)
-                && pass == "oliveadmin123")
+            if (LoginStore.Admin.Matches(user, pass))
             {
                 AdminConsoleForm console = new AdminConsoleForm();
                 console.Show();
@@ -41,7 +41,25 @@ namespace OliveBranchBakesGroupProject
                     Errorlabel2.Text = "Invalid username or password.";
                 else
                     MessageBox.Show("Invalid username or password.");
+
+                txtPassword2.Clear();
+                txtPassword2.Focus();
             }
+        }
+
+        public void ShowForNewLogin()
+        {
+            txtUsername2.Clear();
+            txtPassword2.Clear();
+            Errorlabel2.Text = "";
+            this.Show();
+            this.Activate();
+            txtUsername2.Focus();
+        }
+
+        private void btnExit_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }

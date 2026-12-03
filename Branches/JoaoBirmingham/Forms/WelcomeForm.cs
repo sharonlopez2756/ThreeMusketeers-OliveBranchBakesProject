@@ -48,16 +48,8 @@ namespace OliveBranchBakesGroupProject.Branches.JoaoBirmingham
         private void btnBackToConsole_Click(object sender, EventArgs e)
         {
             // use the console that is already open (hidden) instead of making another one
-            OliveBranchBakesGroupProject.AdminConsoleForm console =
-                Application.OpenForms.OfType<OliveBranchBakesGroupProject.AdminConsoleForm>().FirstOrDefault();
-
-            if (console == null)
-            {
-                console = new OliveBranchBakesGroupProject.AdminConsoleForm();
-            }
-
             returningToConsole = true;
-            console.Show();
+            OliveBranchBakesGroupProject.ConsoleNavigation.ShowConsole();
             this.Close();
         }
 

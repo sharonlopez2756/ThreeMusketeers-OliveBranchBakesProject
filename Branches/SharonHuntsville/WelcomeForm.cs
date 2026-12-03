@@ -10,6 +10,8 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
     
     public partial class WelcomeForm : Form
     {
+        private bool returningToConsole = false;
+
         public WelcomeForm()
         {
             InitializeComponent();
@@ -40,11 +42,9 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
 
         private void BtnBackToConsole_Click(object sender, EventArgs e)
         {
-          
-            OliveBranchBakesGroupProject.AdminConsoleForm console =
-    new OliveBranchBakesGroupProject.AdminConsoleForm();
-            console.Show();
-            this.Hide();
+            returningToConsole = true;
+            OliveBranchBakesGroupProject.ConsoleNavigation.ShowConsole();
+            this.Close();
         }
         private void btnOrder_Click(object sender, EventArgs e)
         {
@@ -69,7 +69,10 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
 
         private void WelcomeForm_FormClosed(object sender, FormClosedEventArgs e)
         {
-            Application.Exit();
+            if (!returningToConsole)
+            {
+                Application.Exit();
+            }
         }
     }
 }
