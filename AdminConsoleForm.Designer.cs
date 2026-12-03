@@ -32,6 +32,7 @@
             this.btnBranch2 = new System.Windows.Forms.Button();
             this.btnBranch3 = new System.Windows.Forms.Button();
             this.btnExit = new System.Windows.Forms.Button();
+            this.btnLogOut = new System.Windows.Forms.Button();
             this.labelAdminConsole = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
@@ -78,13 +79,25 @@
             // 
             this.btnExit.BackColor = System.Drawing.Color.Salmon;
             this.btnExit.Font = new System.Drawing.Font("Old English Text MT", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnExit.Location = new System.Drawing.Point(231, 262);
+            this.btnExit.Location = new System.Drawing.Point(276, 262);
             this.btnExit.Name = "btnExit";
             this.btnExit.Size = new System.Drawing.Size(81, 32);
             this.btnExit.TabIndex = 3;
             this.btnExit.Text = "Exit";
             this.btnExit.UseVisualStyleBackColor = false;
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            // 
+            // btnLogOut
+            // 
+            this.btnLogOut.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.btnLogOut.Font = new System.Drawing.Font("Old English Text MT", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogOut.Location = new System.Drawing.Point(176, 262);
+            this.btnLogOut.Name = "btnLogOut";
+            this.btnLogOut.Size = new System.Drawing.Size(90, 32);
+            this.btnLogOut.TabIndex = 8;
+            this.btnLogOut.Text = "Log Out";
+            this.btnLogOut.UseVisualStyleBackColor = false;
+            this.btnLogOut.Click += new System.EventHandler(this.btnLogOut_Click);
             // 
             // labelAdminConsole
             // 
@@ -128,12 +141,16 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.labelAdminConsole);
+            this.Controls.Add(this.btnLogOut);
             this.Controls.Add(this.btnExit);
             this.Controls.Add(this.btnBranch3);
             this.Controls.Add(this.btnBranch2);
             this.Controls.Add(this.btnBranch1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "AdminConsoleForm";
-            this.Text = "AdminConsoleForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Olive Branch Bakes - Admin Console";
             this.Load += new System.EventHandler(this.AdminConsoleForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
@@ -147,6 +164,7 @@
         private System.Windows.Forms.Button btnBranch2;
         private System.Windows.Forms.Button btnBranch3;
         private System.Windows.Forms.Button btnExit;
+        private System.Windows.Forms.Button btnLogOut;
         private System.Windows.Forms.Label labelAdminConsole;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label2;

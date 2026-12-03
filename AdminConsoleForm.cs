@@ -13,6 +13,9 @@ namespace OliveBranchBakesGroupProject
 {
     public partial class AdminConsoleForm : Form
     {
+        // true when the console closes because of Log Out, so the app keeps running
+        private bool loggingOut = false;
+
         public AdminConsoleForm()
         {
             InitializeComponent();
@@ -56,11 +59,29 @@ namespace OliveBranchBakesGroupProject
             Application.Exit();
         }
 
-        // closing the console with the X ends the app, even if other forms are still hidden
+        // Log Out closes the console and goes back to the admin login
+        private void btnLogOut_Click(object sender, EventArgs e)
+        {
+            loggingOut = true;
+            this.Close();
+        }
+
+        // closing the console with the X ends the app, even if other forms are still hidden.
+        // Log Out closes it too, but shows the admin login again instead.
         protected override void OnFormClosed(FormClosedEventArgs e)
         {
             base.OnFormClosed(e);
-            Application.Exit();
+
+            AdminLoginForm login = Application.OpenForms.OfType<AdminLoginForm>().FirstOrDefault();
+
+            if (loggingOut && login != null)
+            {
+                login.ShowForNewLogin();
+            }
+            else
+            {
+                Application.Exit();
+            }
         }
 
         private void AdminConsoleForm_Load(object sender, EventArgs e)

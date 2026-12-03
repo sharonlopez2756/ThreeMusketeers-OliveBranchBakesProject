@@ -49,6 +49,17 @@ namespace OliveBranchBakesGroupProject
             }
         }
 
+        // Called on Log Out: clears the old login and shows this form again
+        public void ShowForNewLogin()
+        {
+            txtUsername2.Clear();
+            txtPassword2.Clear();
+            Errorlabel2.Text = "";
+            this.Show();
+            this.Activate();
+            txtUsername2.Focus();
+        }
+
         // Exit closes the whole app from the login screen
         private void btnExit_Click(object sender, EventArgs e)
         {
