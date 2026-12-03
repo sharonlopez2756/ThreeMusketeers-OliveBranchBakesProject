@@ -169,6 +169,7 @@
     <Compile Include="BranchLoginForm.Designer.cs">
       <DependentUpon>BranchLoginForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="ConsoleNavigation.cs" />
     <Compile Include="Logins\AdminAccount.cs" />
     <Compile Include="Logins\BranchAccount.cs" />
     <Compile Include="Logins\LoginAccount.cs" />

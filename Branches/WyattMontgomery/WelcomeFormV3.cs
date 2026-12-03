@@ -13,9 +13,14 @@ namespace OliveBranchBakesProject.Branches.WyattMontgomery.Forms
 {
     public partial class WelcomeFormV3 : Form
     {
+        // true when the user leaves with the Back button
+        private bool returningToConsole = false;
+
         public WelcomeFormV3()
         {
             InitializeComponent();
+            this.FormClosed += WelcomeFormV3_FormClosed;
+            this.Text = "Olive Branch Bakes - Montgomery";
             Button btnBackToConsole = new Button();
             btnBackToConsole.Text = "Back";
             btnBackToConsole.Size = new Size(90, 40);
@@ -31,11 +36,21 @@ namespace OliveBranchBakesProject.Branches.WyattMontgomery.Forms
         }
         private void BtnBackToConsole_Click(object sender, EventArgs e)
         {
+            // go back to the console that is already open instead of making a new one
+            returningToConsole = true;
+            OliveBranchBakesGroupProject.ConsoleNavigation.ShowConsole();
+            this.Close();
+        }
 
-            OliveBranchBakesGroupProject.AdminConsoleForm console =
-    new OliveBranchBakesGroupProject.AdminConsoleForm();
-            console.Show();
-            this.Hide();
+        // The console and admin login are hidden while this branch is open,
+        // so closing it with Exit or the X has to end the app.
+        // Without this the app kept running with no window on screen.
+        private void WelcomeFormV3_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            if (!returningToConsole)
+            {
+                Application.Exit();
+            }
         }
         private void WelcomeForm_Load(object sender, EventArgs e)
         {
