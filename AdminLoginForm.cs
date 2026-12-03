@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using OliveBranchBakesGroupProject.Logins;
 
 namespace OliveBranchBakesGroupProject
 {
@@ -28,8 +29,8 @@ namespace OliveBranchBakesGroupProject
             string user = txtUsername2 != null ? (txtUsername2.Text ?? "").Trim() : "";
             string pass = txtPassword2 != null ? (txtPassword2.Text ?? "") : "";
 
-            if (string.Equals(user, "oliveadmin", StringComparison.OrdinalIgnoreCase)
-                && pass == "oliveadmin123")
+            // the admin login is kept in LoginStore with the branch logins
+            if (LoginStore.Admin.Matches(user, pass))
             {
                 AdminConsoleForm console = new AdminConsoleForm();
                 console.Show();

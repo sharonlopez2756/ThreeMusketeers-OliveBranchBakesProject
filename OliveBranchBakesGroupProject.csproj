@@ -163,6 +163,10 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Branches\SharonHuntsville\WelcomeForm.Designer.cs" />
+    <Compile Include="Logins\AdminAccount.cs" />
+    <Compile Include="Logins\BranchAccount.cs" />
+    <Compile Include="Logins\LoginAccount.cs" />
+    <Compile Include="Logins\LoginStore.cs" />
     <Compile Include="AdminLoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
