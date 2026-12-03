@@ -41,7 +41,17 @@ namespace OliveBranchBakesGroupProject
                     Errorlabel2.Text = "Invalid username or password.";
                 else
                     MessageBox.Show("Invalid username or password.");
+
+                // clear the wrong password so the user can type it again
+                txtPassword2.Clear();
+                txtPassword2.Focus();
             }
+        }
+
+        // Exit closes the whole app from the login screen
+        private void btnExit_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }

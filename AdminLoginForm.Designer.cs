@@ -31,6 +31,7 @@
             this.txtUsername2 = new System.Windows.Forms.TextBox();
             this.txtPassword2 = new System.Windows.Forms.TextBox();
             this.btnLogin2 = new System.Windows.Forms.Button();
+            this.btnExit2 = new System.Windows.Forms.Button();
             this.Errorlabel2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
@@ -50,6 +51,7 @@
             this.txtPassword2.Name = "txtPassword2";
             this.txtPassword2.Size = new System.Drawing.Size(193, 20);
             this.txtPassword2.TabIndex = 1;
+            this.txtPassword2.UseSystemPasswordChar = true;
             // 
             // btnLogin2
             // 
@@ -63,14 +65,28 @@
             this.btnLogin2.UseVisualStyleBackColor = false;
             this.btnLogin2.Click += new System.EventHandler(this.btnLogin_Click);
             // 
+            // btnExit2
+            // 
+            this.btnExit2.BackColor = System.Drawing.Color.Salmon;
+            this.btnExit2.Font = new System.Drawing.Font("Old English Text MT", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnExit2.Location = new System.Drawing.Point(156, 189);
+            this.btnExit2.Name = "btnExit2";
+            this.btnExit2.Size = new System.Drawing.Size(77, 31);
+            this.btnExit2.TabIndex = 3;
+            this.btnExit2.Text = "Exit";
+            this.btnExit2.UseVisualStyleBackColor = false;
+            this.btnExit2.Click += new System.EventHandler(this.btnExit_Click);
+            // 
             // Errorlabel2
             // 
             this.Errorlabel2.AutoSize = true;
             this.Errorlabel2.BackColor = System.Drawing.Color.Transparent;
-            this.Errorlabel2.Location = new System.Drawing.Point(135, 194);
+            this.Errorlabel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Errorlabel2.ForeColor = System.Drawing.Color.Firebrick;
+            this.Errorlabel2.Location = new System.Drawing.Point(37, 228);
             this.Errorlabel2.Name = "Errorlabel2";
             this.Errorlabel2.Size = new System.Drawing.Size(0, 13);
-            this.Errorlabel2.TabIndex = 3;
+            this.Errorlabel2.TabIndex = 7;
             // 
             // label1
             // 
@@ -108,18 +124,23 @@
             // AdminLoginForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AcceptButton = this.btnLogin2;
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::OliveBranchBakesGroupProject.Properties.Resources.V4backgroundimageadminconsole;
-            this.ClientSize = new System.Drawing.Size(277, 247);
+            this.ClientSize = new System.Drawing.Size(277, 255);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.Errorlabel2);
+            this.Controls.Add(this.btnExit2);
             this.Controls.Add(this.btnLogin2);
             this.Controls.Add(this.txtPassword2);
             this.Controls.Add(this.txtUsername2);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "AdminLoginForm";
-            this.Text = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Olive Branch Bakes - Admin Login";
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -130,6 +151,7 @@
         private System.Windows.Forms.TextBox txtUsername2;
         private System.Windows.Forms.TextBox txtPassword2;
         private System.Windows.Forms.Button btnLogin2;
+        private System.Windows.Forms.Button btnExit2;
         private System.Windows.Forms.Label Errorlabel2;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
