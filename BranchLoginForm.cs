@@ -4,8 +4,6 @@ using OliveBranchBakesGroupProject.Logins;
 
 namespace OliveBranchBakesGroupProject
 {
-    // Asks for the login of one branch. The console opens it with ShowDialog
-    // and only opens the branch when this form returns DialogResult.OK.
     public partial class BranchLoginForm : Form
     {
         private readonly BranchAccount branch;
@@ -20,7 +18,6 @@ namespace OliveBranchBakesGroupProject
             lblError.Text = "";
         }
 
-        // Shows the login for the branch and returns true only if the right login was typed
         public static bool LoginTo(string branchName, IWin32Window owner)
         {
             using (BranchLoginForm login = new BranchLoginForm(LoginStore.FindBranch(branchName)))

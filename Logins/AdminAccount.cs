@@ -1,6 +1,5 @@
 ﻿namespace OliveBranchBakesGroupProject.Logins
 {
-    // The one login that opens the admin console
     public class AdminAccount : LoginAccount
     {
         public AdminAccount(string username, string password)

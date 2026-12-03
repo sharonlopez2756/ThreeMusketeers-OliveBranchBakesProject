@@ -10,7 +10,6 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
     
     public partial class WelcomeForm : Form
     {
-        // true when the user leaves with the Back to Console button
         private bool returningToConsole = false;
 
         public WelcomeForm()
@@ -43,7 +42,6 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
 
         private void BtnBackToConsole_Click(object sender, EventArgs e)
         {
-            // go back to the console that is already open instead of making a new one
             returningToConsole = true;
             OliveBranchBakesGroupProject.ConsoleNavigation.ShowConsole();
             this.Close();
@@ -71,7 +69,6 @@ namespace OliveBranchBakesGroupProject.Branches.SharonHuntsville
 
         private void WelcomeForm_FormClosed(object sender, FormClosedEventArgs e)
         {
-            // closing with the X ends the app, but Back to Console keeps it running
             if (!returningToConsole)
             {
                 Application.Exit();

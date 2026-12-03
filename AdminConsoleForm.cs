@@ -13,7 +13,6 @@ namespace OliveBranchBakesGroupProject
 {
     public partial class AdminConsoleForm : Form
     {
-        // true when the console closes because of Log Out, so the app keeps running
         private bool loggingOut = false;
 
         public AdminConsoleForm()
@@ -21,8 +20,6 @@ namespace OliveBranchBakesGroupProject
             InitializeComponent();
         }
 
-        // Each branch button asks for that branch's own login first.
-        // Only the right branch login opens the branch.
         private void btnBranch1_Click(object sender, EventArgs e)
         {
             if (BranchLoginForm.LoginTo(LoginStore.Huntsville, this))
@@ -47,7 +44,6 @@ namespace OliveBranchBakesGroupProject
             }
         }
 
-        // Shows the branch and hides the console until the branch goes back to it
         private void OpenBranch(Form branchForm)
         {
             branchForm.Show();
@@ -59,15 +55,13 @@ namespace OliveBranchBakesGroupProject
             Application.Exit();
         }
 
-        // Log Out closes the console and goes back to the admin login
         private void btnLogOut_Click(object sender, EventArgs e)
         {
             loggingOut = true;
             this.Close();
         }
 
-        // closing the console with the X ends the app, even if other forms are still hidden.
-        // Log Out closes it too, but shows the admin login again instead.
+        // closing the console with the X ends the app, even if other forms are still hidden
         protected override void OnFormClosed(FormClosedEventArgs e)
         {
             base.OnFormClosed(e);

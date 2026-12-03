@@ -29,7 +29,6 @@ namespace OliveBranchBakesGroupProject
             string user = txtUsername2 != null ? (txtUsername2.Text ?? "").Trim() : "";
             string pass = txtPassword2 != null ? (txtPassword2.Text ?? "") : "";
 
-            // the admin login is kept in LoginStore with the branch logins
             if (LoginStore.Admin.Matches(user, pass))
             {
                 AdminConsoleForm console = new AdminConsoleForm();
@@ -43,13 +42,11 @@ namespace OliveBranchBakesGroupProject
                 else
                     MessageBox.Show("Invalid username or password.");
 
-                // clear the wrong password so the user can type it again
                 txtPassword2.Clear();
                 txtPassword2.Focus();
             }
         }
 
-        // Called on Log Out: clears the old login and shows this form again
         public void ShowForNewLogin()
         {
             txtUsername2.Clear();
@@ -60,7 +57,6 @@ namespace OliveBranchBakesGroupProject
             txtUsername2.Focus();
         }
 
-        // Exit closes the whole app from the login screen
         private void btnExit_Click(object sender, EventArgs e)
         {
             Application.Exit();

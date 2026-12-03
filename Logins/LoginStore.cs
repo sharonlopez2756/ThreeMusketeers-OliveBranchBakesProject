@@ -3,9 +3,6 @@ using System.Collections.Generic;
 
 namespace OliveBranchBakesGroupProject.Logins
 {
-    // Keeps every login of the app in one place.
-    // Real apps never keep passwords in code: they store hashed passwords in a database.
-    // Hard-coded logins are allowed for this class project.
     public static class LoginStore
     {
         public const string Huntsville = "Huntsville";
@@ -20,11 +17,6 @@ namespace OliveBranchBakesGroupProject.Logins
             new BranchAccount(Birmingham, "birmingham", "bham123"),
             new BranchAccount(Montgomery, "montgomery", "mgm123")
         };
-
-        public static IReadOnlyList<BranchAccount> Branches
-        {
-            get { return branches; }
-        }
 
         public static BranchAccount FindBranch(string branchName)
         {

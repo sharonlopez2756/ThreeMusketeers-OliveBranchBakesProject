@@ -1,6 +1,5 @@
 ﻿namespace OliveBranchBakesGroupProject.Logins
 {
-    // A login that opens only one branch
     public class BranchAccount : LoginAccount
     {
         public BranchAccount(string branchName, string username, string password)
